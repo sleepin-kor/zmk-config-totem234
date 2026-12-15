@@ -48,28 +48,28 @@
 
         base {
             bindings = <
-           &kp Q             &mt AT W            &mt HASH E               &mt DOLLAR R     &kp T    &kp Y      &mt PERCENT U       &mt CARET I              &mt AMPERSAND O      &kp P
-           &mt LEFT_BRACE A  &mt LEFT_BRACKET S  &mt LEFT_PARENTHESIS D   &mt LESS_THAN F  &kp G    &kp H      &mt GREATER_THAN J  &mt RIGHT_PARENTHESIS K  &mt RIGHT_BRACKET L  &mt RIGHT_BRACE SEMI
-&kp LCTRL  &kp Z             &kp X               &kp C                    &kp V            &kp B    &kp N      &kp M               &kp COMMA                &kp DOT              &kp FSLH              &kp APOS
-                                                 &mt LEFT_WIN LANGUAGE_1  &mo 2            &mo 1    &kp SPACE  &kp LEFT_SHIFT      &kp LEFT_ALT
+           &kp Q             &mt AT W            &mt HASH E              &mt DOLLAR R     &kp T    &kp Y      &mt PERCENT U       &mt CARET I              &mt AMPERSAND O      &kp P
+           &mt LEFT_BRACE A  &mt LEFT_BRACKET S  &mt LEFT_PARENTHESIS D  &mt LESS_THAN F  &kp G    &kp H      &mt GREATER_THAN J  &mt RIGHT_PARENTHESIS K  &mt RIGHT_BRACKET L  &mt RIGHT_BRACE SEMI
+&kp LCTRL  &kp Z             &kp X               &kp C                   &kp V            &kp B    &kp N      &kp M               &kp COMMA                &kp DOT              &kp FSLH              &kp APOS
+                                                 &kp LEFT_WIN            &mo 2            &mo 1    &kp SPACE  &kp LEFT_SHIFT      &kp LEFT_ALT
             >;
         };
 
         nav_num {
             bindings = <
-              &kp ESC      &kp BACKSPACE  &kp UP     &kp DELETE  &mt CAPSLOCK GRAVE          &kp PLUS   &kp N7          &kp N8        &kp N9  &mt COMMA PERIOD
-              &kp TAB      &kp LEFT       &kp DOWN   &kp RIGHT   &mt LANGUAGE_2 BACKSLASH    &kp MINUS  &kp N4          &kp N5        &kp N6  &mt COLON ASTERISK
-&kp LEFT_WIN  &kp PAGE_UP  &kp HOME       &kp ENTER  &kp END     &kp PAGE_DOWN               &kp N0     &kp N1          &kp N2        &kp N3  &kp SLASH           &kp LEFT_CONTROL
-                                          &trans     &trans      &trans                      &kp SPACE  &kp LEFT_SHIFT  &kp LEFT_ALT
+              &mt LEFT_SHIFT ESC  &kp BACKSPACE  &kp UP     &kp DELETE  &kp GRAVE        &kp PLUS   &kp N7          &kp N8        &kp N9  &mt COMMA PERIOD
+              &kp TAB             &kp LEFT       &kp DOWN   &kp RIGHT   &kp BACKSLASH    &kp MINUS  &kp N4          &kp N5        &kp N6  &mt COLON ASTERISK
+&kp LEFT_WIN  &kp PAGE_UP         &kp HOME       &kp ENTER  &kp END     &kp PAGE_DOWN    &kp N0     &kp N1          &kp N2        &kp N3  &kp SLASH           &kp LEFT_CONTROL
+                                                 &trans     &trans      &trans           &kp SPACE  &kp LEFT_SHIFT  &kp LEFT_ALT
             >;
         };
 
         mous-1100 {
             bindings = <
-                  &kp LEFT_SHIFT     &kp BACKSPACE          &mmv MOVE_UP    &kp DELETE       &mkp LCLK                   &mo 5        &mkp LCLK       &mkp MCLK     &mkp RCLK      &mt (LG(ESC)) LG(EQUAL)
-                  &kp LEFT_ALT       &mmv MOVE_LEFT         &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mt (LG(DOWN)) LG(UP)       &mo 6        &mkp MB4        &kp LG(UP)    &mkp MB5       &none
-&kp LEFT_CONTROL  &mt (LC(Y)) LC(Z)  &mt (LC(LS(T))) LC(W)  &kp LC(L)       &kp LC(T)        &mt (LG(RIGHT)) LG(LEFT)    &kp LG(TAB)  &kp LG(LEFT)    &kp LG(DOWN)  &kp LG(RIGHT)  &kp LS(LG(S))            &kp LEFT_CONTROL
-                                                            &trans          &trans           &trans                      &mo 4        &kp LEFT_SHIFT  &kp LEFT_ALT
+                  &kp LEFT_SHIFT  &kp BACKSPACE   &mmv MOVE_UP    &kp DELETE       &mkp LCLK       &mo 5        &mkp LCLK       &mkp MCLK     &mkp RCLK      &mt (LG(ESC)) LG(EQUAL)
+                  &kp LEFT_ALT    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp LG(UP)      &mo 6        &mkp MB4        &kp LG(UP)    &mkp MB5       &none
+&kp LEFT_CONTROL  &kp CAPS        &kp LANG2       &kp LANG1       &none            &kp LG(DOWN)    &kp LG(TAB)  &kp LG(LEFT)    &kp LG(DOWN)  &kp LG(RIGHT)  &kp LS(LG(S))            &kp LEFT_CONTROL
+                                                  &trans          &trans           &trans          &mo 4        &kp LEFT_SHIFT  &kp LEFT_ALT
             >;
         };
 
